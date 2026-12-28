@@ -7,7 +7,7 @@ services:
     volumes:
       - ./dashboard:/app/config
     environment:
-      - HOMEPAGE_ALLOWED_HOSTS=localhost:3000
+      - HOMEPAGE_ALLOWED_HOSTS=localhost:3000,homepage:3000
     restart: unless-stopped
 
   uptime-kuma:
